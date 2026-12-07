@@ -1,0 +1,15 @@
+[
+{"from":"jozef-kossowski","to":"jadwiga-pogoda","type":"parent"},
+{"from":"jozef-kossowski","to":"zofia-zochniak","type":"parent"},
+{"from":"jozef-kossowski","to":"jerzy-kossowski","type":"parent"},
+{"from":"jadwiga-pogoda","to":"henryk-pogoda","type":"parent"},
+{"from":"jadwiga-pogoda","to":"danuta-pogoda","type":"parent"},
+{"from":"henryk-pogoda","to":"maciej-pogoda","type":"parent"},
+{"from":"elzbieta-pogoda","to":"maciej-pogoda","type":"parent"},
+{"from":"wojciech-fetter","to":"bronislawa-kossowska","type":"parent"},
+{"from":"helena-fetter","to":"bronislawa-kossowska","type":"parent"},
+{"from":"henryk-pogoda","to":"elzbieta-pogoda","type":"spouse"},
+{"from":"jozef-kossowski","to":"bronislawa-kossowska","type":"spouse"},
+{"from":"jozef-kossowski","to":"stefania-pilat","type":"spouse"},
+{"from":"wojciech-fetter","to":"helena-fetter","type":"spouse"}
+]
