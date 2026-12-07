@@ -1,4 +1,4 @@
-# Pogoda family genealogy site
+# Kossowski family genealogy site
 
 Bilingual (Polish / English) static site. No build step, no server. Hosted free on GitHub Pages.
 
@@ -11,7 +11,7 @@ Bilingual (Polish / English) static site. No build step, no server. Hosted free 
 Preview on your computer: run `python3 -m http.server` in this folder and open http://localhost:8000.
 
 ## Edit the introduction
-Text is in `content/introduction.pl.txt` (Polish) and `content/introduction.en.txt` (English), written about Henryk Pogoda in the third person. Each section starts with a line beginning `## `; line breaks inside a section are kept. Replace the Szymborska motto placeholder with the line from the book.
+Text is in `content/introduction.pl.txt` (Polish) and `content/introduction.en.txt` (English), written about Henryk Pogoda in the third person. Each section starts with a line beginning `## `; line breaks inside a section are kept. The quote block starts with `## ~quote`: put the quote on the line beginning `> ` (it is shown in italics) and the author on the next line.
 
 ## Add photos
 The photos from the book's sample pages are already in `images/`. For new ones, copy the file into `images/` and add an entry to `data/media.json`; a missing file shows a placeholder with its name. To add a photo, add one entry to `media.json` (caption in `pl` and `en`, list of person ids).
@@ -25,3 +25,6 @@ Events about writing the book are left out on purpose.
 
 ## Colours
 All colours are CSS variables at the top of `css/style.css`.
+
+## Updating the site later
+Uploading a file with the same name replaces it, so nothing has to be deleted first (delete only files you no longer want). Easiest routes: GitHub Desktop (clone once, copy the new files over the local folder, Commit, Push) or `git add -A && git commit -m "Update" && git push`. On github.com, "Add file → Upload files" also works: drag the unzipped contents (not the zip) into the page and commit.

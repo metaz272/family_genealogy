@@ -7,7 +7,8 @@
   "note": {
    "pl": "Autor książki.",
    "en": "Author of the book."
-  }
+  },
+  "sex": "m"
  },
  {
   "id": "elzbieta-pogoda",
@@ -17,7 +18,8 @@
   "note": {
    "pl": "Żona Henryka Pogody. Ślub 30.08.1975 w Szczecinie.",
    "en": "Wife of Henryk Pogoda. Married 30.08.1975 in Szczecin."
-  }
+  },
+  "sex": "f"
  },
  {
   "id": "maciej-pogoda",
@@ -27,7 +29,8 @@
   "note": {
    "pl": "Syn Henryka i Elżbiety Pogoda.",
    "en": "Son of Henryk Pogoda and Elżbieta Pogoda."
-  }
+  },
+  "sex": "m"
  },
  {
   "id": "danuta-pogoda",
@@ -36,7 +39,8 @@
   "note": {
    "pl": "Siostra Henryka Pogody.",
    "en": "Sister of Henryk Pogoda."
-  }
+  },
+  "sex": "f"
  },
  {
   "id": "jadwiga-pogoda",
@@ -46,7 +50,8 @@
   "note": {
    "pl": "Matka Henryka Pogody, córka Józefa Kossowskiego.",
    "en": "Mother of Henryk Pogoda, daughter of Józef Kossowski."
-  }
+  },
+  "sex": "f"
  },
  {
   "id": "zofia-zochniak",
@@ -57,7 +62,8 @@
   "note": {
    "pl": "Córka Józefa Kossowskiego; mieszkała w Bełchatowie; zmarła w wieku 92 lat.",
    "en": "Daughter of Józef Kossowski; lived in Bełchatów; died aged 92."
-  }
+  },
+  "sex": "f"
  },
  {
   "id": "jerzy-kossowski",
@@ -66,7 +72,8 @@
   "note": {
    "pl": "Syn Józefa Kossowskiego.",
    "en": "Son of Józef Kossowski."
-  }
+  },
+  "sex": "m"
  },
  {
   "id": "jozef-kossowski",
@@ -76,7 +83,8 @@
   "note": {
    "pl": "Dziadek Henryka Pogody; pracował w Spółdzielni Rolnej w Szczecinie.",
    "en": "Grandfather of Henryk Pogoda; worked at an agricultural cooperative in Szczecin."
-  }
+  },
+  "sex": "m"
  },
  {
   "id": "bronislawa-kossowska",
@@ -87,7 +95,8 @@
   "note": {
    "pl": "Babcia Henryka Pogody; urodzona w Biskupiu k. Ślesina; zmarła w Szczecinie.",
    "en": "Grandmother of Henryk Pogoda; born in Biskupie near Ślesin; died in Szczecin."
-  }
+  },
+  "sex": "f"
  },
  {
   "id": "stefania-pilat",
@@ -96,7 +105,8 @@
   "note": {
    "pl": "Druga żona Józefa Kossowskiego (ślub 1968).",
    "en": "Second wife of Józef Kossowski (married 1968)."
-  }
+  },
+  "sex": "f"
  },
  {
   "id": "wojciech-fetter",
@@ -105,7 +115,8 @@
   "note": {
    "pl": "Ojciec Bronisławy Kossowskiej; właściciel majątku ok. 1000 ha.",
    "en": "Father of Bronisława Kossowska; owned an estate of about 1,000 ha."
-  }
+  },
+  "sex": "m"
  },
  {
   "id": "helena-fetter",
@@ -115,7 +126,8 @@
   "note": {
    "pl": "Matka Bronisławy Kossowskiej.",
    "en": "Mother of Bronisława Kossowska."
-  }
+  },
+  "sex": "f"
  },
  {
   "id": "krystyna-soltysiak",
@@ -125,7 +137,8 @@
   "note": {
    "pl": "Córka Władysława Fettera, brata Bronisławy Kossowskiej; pomogła w powstaniu książki.",
    "en": "Daughter of Władysław Fetter, brother of Bronisława Kossowska; helped with the book."
-  }
+  },
+  "sex": "f"
  },
  {
   "id": "bozena-owczarek",
@@ -135,7 +148,8 @@
   "note": {
    "pl": "Pomogła w powstaniu książki.",
    "en": "Helped with the book."
-  }
+  },
+  "sex": "f"
  },
  {
   "id": "wanda-kowalska",
@@ -144,6 +158,7 @@
   "note": {
    "pl": "Pomogła w powstaniu książki.",
    "en": "Helped with the book."
-  }
+  },
+  "sex": "f"
  }
 ]
