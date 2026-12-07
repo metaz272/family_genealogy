@@ -1,0 +1,164 @@
+[
+ {
+  "id": "henryk-pogoda",
+  "first": "Henryk",
+  "last": "Pogoda",
+  "born": "c. 1951–52",
+  "note": {
+   "pl": "Autor książki.",
+   "en": "Author of the book."
+  },
+  "sex": "m"
+ },
+ {
+  "id": "elzbieta-pogoda",
+  "first": "Elżbieta",
+  "last": "Pogoda",
+  "maiden": "Dubaj",
+  "note": {
+   "pl": "Żona Henryka Pogody. Ślub 30.08.1975 w Szczecinie.",
+   "en": "Wife of Henryk Pogoda. Married 30.08.1975 in Szczecin."
+  },
+  "sex": "f"
+ },
+ {
+  "id": "maciej-pogoda",
+  "first": "Maciej",
+  "last": "Pogoda",
+  "born": "18.11.1976",
+  "note": {
+   "pl": "Syn Henryka i Elżbiety Pogoda.",
+   "en": "Son of Henryk Pogoda and Elżbieta Pogoda."
+  },
+  "sex": "m"
+ },
+ {
+  "id": "danuta-pogoda",
+  "first": "Danuta",
+  "last": "Pogoda",
+  "note": {
+   "pl": "Siostra Henryka Pogody.",
+   "en": "Sister of Henryk Pogoda."
+  },
+  "sex": "f"
+ },
+ {
+  "id": "jadwiga-pogoda",
+  "first": "Jadwiga",
+  "last": "Pogoda",
+  "maiden": "Kossowska",
+  "note": {
+   "pl": "Matka Henryka Pogody, córka Józefa Kossowskiego.",
+   "en": "Mother of Henryk Pogoda, daughter of Józef Kossowski."
+  },
+  "sex": "f"
+ },
+ {
+  "id": "zofia-zochniak",
+  "first": "Zofia",
+  "last": "Zochniak",
+  "maiden": "Kossowska",
+  "died": "2018",
+  "note": {
+   "pl": "Córka Józefa Kossowskiego; mieszkała w Bełchatowie; zmarła w wieku 92 lat.",
+   "en": "Daughter of Józef Kossowski; lived in Bełchatów; died aged 92."
+  },
+  "sex": "f"
+ },
+ {
+  "id": "jerzy-kossowski",
+  "first": "Jerzy",
+  "last": "Kossowski",
+  "note": {
+   "pl": "Syn Józefa Kossowskiego.",
+   "en": "Son of Józef Kossowski."
+  },
+  "sex": "m"
+ },
+ {
+  "id": "jozef-kossowski",
+  "first": "Józef",
+  "last": "Kossowski",
+  "born": "c. 1890–91",
+  "note": {
+   "pl": "Dziadek Henryka Pogody; pracował w Spółdzielni Rolnej w Szczecinie.",
+   "en": "Grandfather of Henryk Pogoda; worked at an agricultural cooperative in Szczecin."
+  },
+  "sex": "m"
+ },
+ {
+  "id": "bronislawa-kossowska",
+  "first": "Bronisława",
+  "last": "Kossowska",
+  "maiden": "Fetter",
+  "died": "1969",
+  "note": {
+   "pl": "Babcia Henryka Pogody; urodzona w Biskupiu k. Ślesina; zmarła w Szczecinie.",
+   "en": "Grandmother of Henryk Pogoda; born in Biskupie near Ślesin; died in Szczecin."
+  },
+  "sex": "f"
+ },
+ {
+  "id": "stefania-pilat",
+  "first": "Stefania",
+  "last": "Piłat",
+  "note": {
+   "pl": "Druga żona Józefa Kossowskiego (ślub 1968).",
+   "en": "Second wife of Józef Kossowski (married 1968)."
+  },
+  "sex": "f"
+ },
+ {
+  "id": "wojciech-fetter",
+  "first": "Wojciech",
+  "last": "Fetter",
+  "note": {
+   "pl": "Ojciec Bronisławy Kossowskiej; właściciel majątku ok. 1000 ha.",
+   "en": "Father of Bronisława Kossowska; owned an estate of about 1,000 ha."
+  },
+  "sex": "m"
+ },
+ {
+  "id": "helena-fetter",
+  "first": "Helena",
+  "last": "Fetter",
+  "maiden": "Grabowska",
+  "note": {
+   "pl": "Matka Bronisławy Kossowskiej.",
+   "en": "Mother of Bronisława Kossowska."
+  },
+  "sex": "f"
+ },
+ {
+  "id": "krystyna-soltysiak",
+  "first": "Krystyna",
+  "last": "Sołtysiak",
+  "maiden": "Fetter",
+  "note": {
+   "pl": "Córka Władysława Fettera, brata Bronisławy Kossowskiej; pomogła w powstaniu książki.",
+   "en": "Daughter of Władysław Fetter, brother of Bronisława Kossowska; helped with the book."
+  },
+  "sex": "f"
+ },
+ {
+  "id": "bozena-owczarek",
+  "first": "Bożena",
+  "last": "Owczarek",
+  "maiden": "Sołtysiak",
+  "note": {
+   "pl": "Pomogła w powstaniu książki.",
+   "en": "Helped with the book."
+  },
+  "sex": "f"
+ },
+ {
+  "id": "wanda-kowalska",
+  "first": "Wanda",
+  "last": "Kowalska",
+  "note": {
+   "pl": "Pomogła w powstaniu książki.",
+   "en": "Helped with the book."
+  },
+  "sex": "f"
+ }
+]
