@@ -69,3 +69,18 @@ figcaption{padding:.6rem .8rem;font-size:.95rem}
 .hax .ec{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.6rem .7rem;font-size:1.05rem;line-height:1.4}
 .hax .up .ec{grid-row:1;align-self:end;margin-bottom:.4rem}
 .hax .down .ec{grid-row:3;align-self:start;margin-top:.4rem}
+
+.gwrap{position:relative}
+.gtools{position:absolute;top:.5rem;left:.5rem;z-index:2;display:flex;gap:.4rem}
+.gtools button{font-size:.9rem;padding:.15rem .6rem;background:var(--surface);border-color:var(--line)}
+.gtools button[aria-pressed=true]{background:var(--theme);border-color:var(--text)}
+.split aside h4{margin:.8rem 0 .3rem;font-size:1.05rem}
+.evs{list-style:none;margin:0 0 .5rem;padding:0}
+.evs li{margin:0 0 .5rem;font-size:1rem;line-height:1.4}
+.cover{cursor:zoom-in}
+.zoombtn{margin-top:.5rem;background:var(--surface);border-color:var(--line)}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(28,38,34,.92);display:grid;grid-template-rows:auto 1fr}
+.lbbar{display:flex;gap:.5rem;justify-content:flex-end;padding:.6rem 1rem}
+.lbbar button{background:var(--surface);border-color:var(--line);min-width:2.6rem}
+.lbs{overflow:auto;display:grid}
+.lbs img{margin:auto;max-width:none;display:block}

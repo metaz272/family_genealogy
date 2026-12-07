@@ -47,29 +47,21 @@
  {
   "from": "henryk-pogoda",
   "to": "elzbieta-pogoda",
-  "type": "spouse",
-  "note": {
-   "pl": "ślub 1975",
-   "en": "married 1975"
-  }
+  "type": "spouse"
  },
  {
   "from": "jozef-kossowski",
   "to": "bronislawa-kossowska",
   "type": "spouse",
   "note": {
-   "pl": "rozwód 1968",
-   "en": "divorced 1968"
+   "pl": "rozwiedzeni",
+   "en": "divorced"
   }
  },
  {
   "from": "jozef-kossowski",
   "to": "stefania-pilat",
-  "type": "spouse",
-  "note": {
-   "pl": "ślub 1968",
-   "en": "married 1968"
-  }
+  "type": "spouse"
  },
  {
   "from": "wojciech-fetter",
